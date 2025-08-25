@@ -1,0 +1,81 @@
+.admin-dashboard-wrapper .top-categories {
+  background-color: white;
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e2e8f0;
+}
+
+.admin-dashboard-wrapper .categories-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 1rem 0;
+}
+
+.admin-dashboard-wrapper .categories-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.admin-dashboard-wrapper .category-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background-color: #f8fafc;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s;
+}
+
+.admin-dashboard-wrapper .category-item:hover {
+  background-color: #f1f5f9;
+}
+
+.admin-dashboard-wrapper .category-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.admin-dashboard-wrapper .category-indicator {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 50%;
+}
+
+.admin-dashboard-wrapper .category-name {
+  color: #64748b;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.admin-dashboard-wrapper .category-percentage {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 80px;
+}
+
+.admin-dashboard-wrapper .percentage-text {
+  font-weight: 600;
+  color: #1e293b;
+  font-size: 0.875rem;
+  min-width: 30px;
+  text-align: right;
+}
+
+.admin-dashboard-wrapper .percentage-bar {
+  width: 40px;
+  height: 4px;
+  background-color: #e2e8f0;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.admin-dashboard-wrapper .percentage-fill {
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
